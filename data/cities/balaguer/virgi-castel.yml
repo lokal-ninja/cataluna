@@ -7,5 +7,5 @@ city: Balaguer
 street: Carrer del Doctor Fleming
 housenumber: "35"
 phone: ""
-opening_hours: Tu-Th 09:00-13:00 15-20:00 Fr 9:00-19:00 Sa 9:00-16
+opening_hours: Tu-Th 09:00-13:00,15:00-20:00; Fr 09:00-19:00; Sa 09:00-16:00
 website: ""
